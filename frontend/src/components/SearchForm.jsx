@@ -43,7 +43,7 @@ const SearchForm = () => {
       <div className="flex gap-4 mb-4">
         <button
           className={`px-6 py-2 rounded-t-lg font-medium transition-colors ${
-            tripType === 'roundtrip' ? 'bg-white text-gray-900' : 'bg-white/80 text-gray-600 hover:bg-white'
+            tripType === 'roundtrip' ? 'bg-white text-navy-900' : 'bg-white/80 text-gray-600 hover:bg-white'
           }`}
           onClick={() => setTripType('roundtrip')}
         >
@@ -51,7 +51,7 @@ const SearchForm = () => {
         </button>
         <button
           className={`px-6 py-2 rounded-t-lg font-medium transition-colors ${
-            tripType === 'oneway' ? 'bg-white text-gray-900' : 'bg-white/80 text-gray-600 hover:bg-white'
+            tripType === 'oneway' ? 'bg-white text-navy-900' : 'bg-white/80 text-gray-600 hover:bg-white'
           }`}
           onClick={() => setTripType('oneway')}
         >
@@ -70,7 +70,7 @@ const SearchForm = () => {
               <select
                 value={fromLocation}
                 onChange={(e) => setFromLocation(e.target.value)}
-                className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 appearance-none cursor-pointer"
+                className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 appearance-none cursor-pointer"
               >
                 {airports.map((airport) => (
                   <option key={airport.code} value={airport.code}>
@@ -89,7 +89,7 @@ const SearchForm = () => {
               <select
                 value={toLocation}
                 onChange={(e) => setToLocation(e.target.value)}
-                className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 appearance-none cursor-pointer"
+                className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 appearance-none cursor-pointer"
               >
                 {airports.map((airport) => (
                   <option key={airport.code} value={airport.code}>
@@ -109,7 +109,7 @@ const SearchForm = () => {
                 type="date"
                 value={departDate}
                 onChange={(e) => setDepartDate(e.target.value)}
-                className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 cursor-pointer"
+                className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 cursor-pointer"
                 required
               />
             </div>
@@ -125,7 +125,7 @@ const SearchForm = () => {
                   type="date"
                   value={returnDate}
                   onChange={(e) => setReturnDate(e.target.value)}
-                  className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 cursor-pointer"
+                  className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 cursor-pointer"
                   required
                 />
               </div>
@@ -140,7 +140,7 @@ const SearchForm = () => {
               <button
                 type="button"
                 onClick={() => setShowTravelerDropdown(!showTravelerDropdown)}
-                className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500 text-left bg-white"
+                className="w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 text-left bg-white"
               >
                 {totalTravelers} Adult{totalTravelers !== 1 ? 's' : ''}, {cabinClass}
                 <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2" size={20} />
@@ -198,7 +198,7 @@ const SearchForm = () => {
                     <select
                       value={cabinClass}
                       onChange={(e) => setCabinClass(e.target.value)}
-                      className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
+                      className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500"
                     >
                       <option>Economy</option>
                       <option>Premium Economy</option>
@@ -210,7 +210,7 @@ const SearchForm = () => {
                   <button
                     type="button"
                     onClick={() => setShowTravelerDropdown(false)}
-                    className="w-full bg-red-600 text-white py-2 rounded-lg hover:bg-red-700 transition-colors font-medium"
+                    className="w-full bg-teal-600 text-white py-2 rounded-lg hover:bg-teal-700 transition-colors font-medium"
                   >
                     DONE
                   </button>
@@ -222,7 +222,7 @@ const SearchForm = () => {
           {/* Search Button */}
           <button
             type="submit"
-            className="bg-red-600 text-white py-3 px-8 rounded-lg hover:bg-red-700 transition-colors font-semibold flex items-center justify-center gap-2 col-span-1 md:col-span-2 lg:col-span-1"
+            className="bg-teal-600 text-white py-3 px-8 rounded-lg hover:bg-teal-700 transition-all font-semibold flex items-center justify-center gap-2 col-span-1 md:col-span-2 lg:col-span-1 shadow-md hover:shadow-lg"
           >
             <Search size={20} />
             Search

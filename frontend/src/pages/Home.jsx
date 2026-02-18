@@ -168,7 +168,7 @@ const Home = () => {
             </p>
             <button 
               onClick={() => setShowCookieBanner(false)}
-              className="bg-red-600 hover:bg-red-700 px-6 py-2 rounded-lg font-medium transition-colors whitespace-nowrap"
+              className="bg-teal-600 hover:bg-teal-700 px-6 py-2 rounded-lg font-medium transition-colors whitespace-nowrap"
             >
               Accept & Continue
             </button>

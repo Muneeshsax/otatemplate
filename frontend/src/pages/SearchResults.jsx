@@ -30,12 +30,23 @@ const SearchResults = () => {
   );
 
   const handleBookFlight = (flight) => {
-    alert(`Flight booking functionality is mocked. Selected flight: ${flight.outbound.flightNumber} for $${flight.price}`);
+    setSelectedFlight(flight);
+    setShowModal(true);
   };
 
   return (
     <div className="min-h-screen bg-gray-50">
+      <SEO 
+        title={`Cheap Flights from ${fromAirport?.city} to ${toAirport?.city} - BookMyFlight.com`}
+        description={`Book cheap flights from ${fromAirport?.city} to ${toAirport?.city}. Compare ${flights.length} flights and find the best deals. Starting from $${flights[0]?.price}.`}
+      />
       <Header />
+
+      <BookingModal 
+        isOpen={showModal}
+        onClose={() => setShowModal(false)}
+        flightDetails={selectedFlight}
+      />
 
       {/* Search Summary */}
       <div className="bg-white shadow-sm border-b">

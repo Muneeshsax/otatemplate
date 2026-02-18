@@ -1,6 +1,8 @@
-import React, { useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
+import BookingModal from '../components/BookingModal';
 import { generateMockFlights, airports } from '../data/mockData';
 import { Plane, Clock, ChevronRight, ArrowLeft } from 'lucide-react';
 import { format } from 'date-fns';
@@ -8,6 +10,8 @@ import { format } from 'date-fns';
 const SearchResults = () => {
   const [searchParams] = useSearchParams();
   const navigate = useNavigate();
+  const [selectedFlight, setSelectedFlight] = useState(null);
+  const [showModal, setShowModal] = useState(false);
 
   const from = searchParams.get('from') || 'ORD';
   const to = searchParams.get('to') || 'LAX';

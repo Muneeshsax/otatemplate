@@ -27,7 +27,7 @@ const MyBookings = () => {
             </p>
             <button
               onClick={() => navigate('/')}
-              className="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
+              className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors"
             >
               Search Flights
             </button>

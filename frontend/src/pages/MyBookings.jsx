@@ -1,6 +1,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import Header from '../components/Header';
+import SEO from '../components/SEO';
 import { Search } from 'lucide-react';
 
 const MyBookings = () => {
@@ -8,6 +9,10 @@ const MyBookings = () => {
 
   return (
     <div className="min-h-screen bg-gray-50">
+      <SEO 
+        title="My Bookings - BookMyFlight.com"
+        description="View and manage your flight bookings with BookMyFlight.com"
+      />
       <Header />
 
       <div className="container mx-auto px-4 py-16">

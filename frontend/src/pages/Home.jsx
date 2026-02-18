@@ -157,17 +157,22 @@ const Home = () => {
       </footer>
 
       {/* Cookie Consent Banner */}
-      <div className="fixed bottom-0 left-0 right-0 bg-gray-900 text-white py-4 px-4 z-50 shadow-lg">
-        <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-sm">
-            Our site uses cookies so we can provide you with the best possible web experience.{' '}
-            <a href="#" className="underline hover:text-gray-300">Click here</a> to learn more about how we use cookies.
-          </p>
-          <button className="bg-red-600 hover:bg-red-700 px-6 py-2 rounded-lg font-medium transition-colors whitespace-nowrap">
-            Accept & Continue
-          </button>
+      {showCookieBanner && (
+        <div className="fixed bottom-0 left-0 right-0 bg-gray-900 text-white py-4 px-4 z-50 shadow-lg">
+          <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p className="text-sm">
+              Our site uses cookies so we can provide you with the best possible web experience.{' '}
+              <a href="#" className="underline hover:text-gray-300">Click here</a> to learn more about how we use cookies.
+            </p>
+            <button 
+              onClick={() => setShowCookieBanner(false)}
+              className="bg-red-600 hover:bg-red-700 px-6 py-2 rounded-lg font-medium transition-colors whitespace-nowrap"
+            >
+              Accept & Continue
+            </button>
+          </div>
         </div>
-      </div>
+      )}
     </div>
   );
 };

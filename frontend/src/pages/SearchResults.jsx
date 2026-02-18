@@ -35,10 +35,6 @@ const SearchResults = () => {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <SEO 
-        title={`Cheap Flights from ${fromAirport?.city} to ${toAirport?.city} - BookMyFlight.com`}
-        description={`Book cheap flights from ${fromAirport?.city} to ${toAirport?.city}. Compare ${flights.length} flights and find the best deals. Starting from $${flights[0]?.price}.`}
-      />
       <Header />
 
       <BookingModal 

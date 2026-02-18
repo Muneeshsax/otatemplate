@@ -172,7 +172,7 @@ const SearchResults = () => {
                   </div>
                   <button
                     onClick={() => handleBookFlight(flight)}
-                    className="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors w-full lg:w-auto"
+                    className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold transition-colors w-full lg:w-auto"
                   >
                     Book Now
                   </button>

@@ -85,7 +85,7 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {/* Feature 1 */}
             <div className="bg-white rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-shadow">
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-red-100 rounded-full mb-4">
+              <div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-4">
                 <Award className="text-red-600" size={32} />
               </div>
               <h3 className="text-xl font-bold mb-3">Best Price Guarantee</h3>
@@ -96,7 +96,7 @@ const Home = () => {
 
             {/* Feature 2 */}
             <div className="bg-white rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-shadow">
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-red-100 rounded-full mb-4">
+              <div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-4">
                 <Clock className="text-red-600" size={32} />
               </div>
               <h3 className="text-xl font-bold mb-3">Quick & Easy</h3>
@@ -108,7 +108,7 @@ const Home = () => {
 
             {/* Feature 3 */}
             <div className="bg-white rounded-lg p-8 text-center shadow-sm hover:shadow-md transition-shadow">
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-red-100 rounded-full mb-4">
+              <div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-4">
                 <Headphones className="text-red-600" size={32} />
               </div>
               <h3 className="text-xl font-bold mb-3">24/7 Customer Support</h3>

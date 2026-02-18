@@ -1,7 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { useSearchParams, useNavigate } from 'react-router-dom';
 import Header from '../components/Header';
-import SEO from '../components/SEO';
 import BookingModal from '../components/BookingModal';
 import { generateMockFlights, airports } from '../data/mockData';
 import { Plane, Clock, ChevronRight, ArrowLeft } from 'lucide-react';

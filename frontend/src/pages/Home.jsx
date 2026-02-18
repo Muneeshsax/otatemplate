@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Header from '../components/Header';
 import SearchForm from '../components/SearchForm';
+import SEO from '../components/SEO';
 import { Star, Award, Clock, Headphones } from 'lucide-react';
 
 const Home = () => {

@@ -1,9 +1,10 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Header from '../components/Header';
 import SearchForm from '../components/SearchForm';
 import { Star, Award, Clock, Headphones } from 'lucide-react';
 
 const Home = () => {
+  const [showCookieBanner, setShowCookieBanner] = useState(true);
   const airlineLogos = [
     { name: 'United Airlines', logo: 'https://www.gstatic.com/flights/airline_logos/70px/UA.png' },
     { name: 'Delta', logo: 'https://www.gstatic.com/flights/airline_logos/70px/DL.png' },
